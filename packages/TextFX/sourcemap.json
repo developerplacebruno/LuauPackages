@@ -1,0 +1,1 @@
+{"name":"TextFX","className":"ModuleScript","filePaths":["src/init.luau","default.project.json"],"children":[{"name":"Counting","className":"ModuleScript","filePaths":["src/Counting.luau"]},{"name":"Typewriter","className":"ModuleScript","filePaths":["src/Typewriter.luau"]}]}
